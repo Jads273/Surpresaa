@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: #10091b;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* =========================
+   FUNDO
+========================= */
+
+section {
+    min-height: 100vh;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.inicio {
+    display: flex;
+    background:
+        radial-gradient(circle at top, #43205f, transparent 45%),
+        linear-gradient(145deg, #10091b, #24102f);
+}
+
+
+/* =========================
+   INÍCIO
+========================= */
+
+.coracao {
+    font-size: 70px;
+    color: #b58cff;
+    animation: pulsar 2s infinite;
+    text-shadow: 0 0 30px #a66cff;
+}
+
+.pequeno {
+    color: #cbb9d8;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    margin: 20px 0 10px;
+}
+
+h1 {
+    font-size: 38px;
+    line-height: 1.2;
+    margin: 10px 0;
+}
+
+.subtitulo {
+    color: #cbb9d8;
+    font-family: Arial, sans-serif;
+    margin: 15px 0 30px;
+}
+
+button {
+    border: none;
+    background: #e75ca7;
+    color: white;
+    padding: 16px 25px;
+    border-radius: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(231, 92, 167, 0.3);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+
+/* =========================
+   CARTA
+========================= */
+
+.carta {
+    background:
+        radial-gradient(circle at top, #43205f, transparent 45%),
+        #10091b;
+}
+
+.cartao {
+    width: 100%;
+    max-width: 500px;
+    background: rgba(35, 22, 44, 0.9);
+    border: 1px solid rgba(181, 140, 255, 0.3);
+    border-radius: 25px;
+    padding: 30px;
+    box-shadow: 0 0 40px rgba(142, 81, 190, 0.2);
+    text-align: left;
+}
+
+.destinatario {
+    color: #b58cff;
+    font-style: italic;
+    font-size: 21px;
+    margin-bottom: 30px;
+}
+
+.cartao h2 {
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+.cartao p {
+    color: #eee4f2;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.final-carta {
+    text-align: center;
+    font-size: 22px !important;
+}
+
+.assinatura {
+    text-align: right;
+    margin-top: 30px;
+    color: #c8a9ff !important;
+}
+
+
+/* =========================
+   MEMÓRIAS
+========================= */
+
+.memorias {
+    background:
+        radial-gradient(circle at top, #43205f, transparent 50%),
+        #10091b;
+}
+
+.memorias h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.galeria {
+    width: 100%;
+    max-width: 850px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.foto {
+    background: #24172c;
+    padding: 10px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.foto img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.foto p {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #d9cbe0;
+    padding: 10px 3px 5px;
+}
+
+
+/* =========================
+   FINAL
+========================= */
+
+.final {
+    background:
+        radial-gradient(circle at center, #51226e, transparent 50%),
+        #10091b;
+}
+
+.final p {
+    max-width: 500px;
+    color: #ddd0e5;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+.frase-final {
+    font-size: 22px;
+    color: #f09bc8 !important;
+}
+
+
+/* =========================
+   ANIMAÇÃO
+========================= */
+
+@keyframes pulsar {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.15);
+    }
+
+}
+
+
+/* CORAÇÕES FLUTUANDO */
+
+.coracao-flutuante {
+    position: fixed;
+    bottom: -30px;
+    color: #e78cff;
+    font-size: 20px;
+    pointer-events: none;
+    animation: subir 5s linear forwards;
+    z-index: 10;
+}
+
+@keyframes subir {
+
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================
+   CELULAR
+========================= */
+
+@media (max-width: 650px) {
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .cartao {
+        padding: 25px 20px;
+    }
+
+    .cartao p {
+        font-size: 16px;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+        max-width: 350px;
+    }
+
+}
